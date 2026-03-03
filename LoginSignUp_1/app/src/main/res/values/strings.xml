@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name" translatable="false">LoginSignUp_1</string>
+
+    <string name="logo_text" translatable="false">
+    &lt;font color="#FFD700"&gt;Q&lt;/font&gt;&lt;font color="#000000"&gt;B&lt;/font&gt;
+    </string>
+    <string name="quickbite">QuickBite</string>
+    <string name="your_email">Your email</string>
+    <string name="enter_your_email">Enter your email:</string>
+    <string name="repeat_password">Repeat Password</string>
+    <string name="repeat_your_password">Repeat your password:</string>
+</resources>
